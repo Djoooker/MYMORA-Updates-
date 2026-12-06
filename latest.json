@@ -1,9 +1,12 @@
 {
-  "version": "2.26.0",
+  "version": "2.37.0",
   "apkUrl": "https://github.com/Djoooker/MYMORA-Updates-/releases/latest/download/MYMORA.apk",
   "changelog": [
-    "In-App-Updateprüfung hinzugefügt",
-    "Updates können künftig direkt über MYMORA geprüft werden",
+    "Tägliche Schreibfelder für Gedanken, Notizen und Wissen",
+    "Tageshistorie mit dauerhaft gespeicherten Einträgen",
+    "Eigene Unterkategorien mit Sortierung",
+    "Listen- und Kachelansicht für gesammelte Einträge",
+    "Bestehende Wissenseinträge werden übernommen",
     "Verbesserungen und Fehlerbehebungen"
   ]
 }
